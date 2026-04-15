@@ -4,3 +4,4 @@ dist
 .env.local
 *.local
 data-local/
+.github/workflows/
